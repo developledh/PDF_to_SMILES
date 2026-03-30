@@ -1,0 +1,35 @@
+# PDF processing
+PyMuPDF==1.24.9
+pdfplumber==0.11.4
+
+# OCR
+pytesseract==0.3.13
+Pillow==10.4.0
+
+# Image processing
+opencv-python-headless==4.10.0.84
+"numpy<2.0"
+scipy==1.13.1
+
+# Chemical structure recognition (primary)
+molscribe==1.1.1
+
+# ML runtime (Apple Silicon MPS)
+torch==2.3.1
+torchvision==0.18.1
+
+# Chemistry / validation
+rdkit==2024.3.5
+
+# Data
+pandas==2.2.3
+
+# Utilities
+tqdm==4.66.5
+loguru==0.7.2
+
+# Claude API (HOMO/LUMO Vision extraction fallback)
+anthropic>=0.40.0
+
+# DECIMER (optional fallback, TensorFlow-based — install separately if needed):
+# pip install tensorflow-macos tensorflow-metal DECIMER==2.3.0
